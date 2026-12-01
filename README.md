@@ -103,7 +103,7 @@ Test run should return HTTP 200:
 {"success":true,"postsFetched":9,"newPosts":0}
 ```
 
-GitHub Actions workflow `.github/workflows/check-tibo.yml` is an optional backup. The monitor is idempotent.
+The optional [Check Tibo workflow](.github/workflows/check-tibo.yml) is a backup. Set the GitHub Actions repository secrets `APP_URL` to the deployment’s base URL and `CRON_SECRET` to the same value used by the deployment. Then use **Run workflow** to verify the backup. The monitor is idempotent.
 
 ## Telegram
 
